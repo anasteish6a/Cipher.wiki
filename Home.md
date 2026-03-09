@@ -11,9 +11,7 @@
 ### Диаграмма классов клиент
 ### Диаграмма классов сервер
 ### Диаграмма UseCase
-<img width="1669" height="1502" alt="image" src="https://github.com/user-attachments/assets/bb3c83e6-a892-44c5-bccc-1e051aa4bdb1" />
 <img width="1182" height="989" alt="image" src="https://github.com/user-attachments/assets/8670565e-3c2d-4982-9464-d87c97087654" />
-
 ## Ход работы
 ### 18.02-25.02 (1 этап)
 * Регистрация на GitHub (все участники)
