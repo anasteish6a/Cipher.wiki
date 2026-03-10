@@ -11,7 +11,7 @@
 ### Диаграмма классов клиент
 ### Диаграмма классов сервер
 ### Диаграмма UseCase
-![Diagram](https://github.com/anasteish6a/Cipher/wiki/images/diagram.png)
+![Diagram](https://github.com/anasteish6a/Cipher/blob/main/UseCase.drawio.png)
 ## Ход работы
 ### 18.02-25.02 (1 этап)
 * Регистрация на GitHub (все участники)
