@@ -9,6 +9,7 @@
 Багаутдинов Амир
 ## Документация
 ### Диаграмма классов клиент
+![Diagram](https://github.com/anasteish6a/Cipher/blob/main/Диаграмма%20классов%20для%20клиента.drawio.png)
 ### Диаграмма классов сервер
 ### Диаграмма UseCase
 ![Diagram](https://github.com/anasteish6a/Cipher/blob/main/UseCase.drawio.png)
