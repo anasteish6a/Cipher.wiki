@@ -11,8 +11,11 @@
 ### Диаграмма классов клиент
 ![Diagram](https://github.com/anasteish6a/Cipher/blob/main/Диаграмма%20классов%20для%20клиента.drawio.png)
 ### Диаграмма классов сервер
+![Diagram](https://github.com/anasteish6a/Cipher/blob/main/ClientServer.drawio.png)
 ### Диаграмма UseCase
 ![Diagram](https://github.com/anasteish6a/Cipher/blob/main/UseCase.drawio.png)
+### 
+![alt]()
 ## Ход работы
 ### 18.02-25.02 (1 этап)
 * Регистрация на GitHub (все участники)
