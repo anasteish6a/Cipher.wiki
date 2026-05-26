@@ -48,7 +48,7 @@ docs | Проектная документация и диаграммы |
 ### Алгоритм деления пополам
 ![alt](https://github.com/anasteish6a/Cipher/blob/main/diagrams/%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC%20%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F%20%D0%BF%D0%BE%D0%BF%D0%BE%D0%BB%D0%B0%D0%BC.jpg)
 ***
-## [Стратегия тестирования](doc616447465_706956976?hash=dUKTSej5MvW0IfHzrkrFMSIpOmwaZkXCZ6COPo4XOZg&dl=KS9rgaUqMMuRLN7mzAeO7WEC3BYX6iGfdYrWf3i3ZU4&from_module=vkmsg_desktop)
+## [Стратегия тестирования](https://docs.google.com/spreadsheets/d/1j6jVaQz8PZXugNqfxsf08uHAP7I_m12W5bSZfYnjANY/edit?hl=ru&gid=0#gid=0)
 ## Ход работы
 ### 18.02-25.02 (1 этап)
 * Регистрация на GitHub (все участники)
